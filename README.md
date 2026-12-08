@@ -143,4 +143,4 @@ Know a tool that belongs here, or a listing that changed? [Open an issue or a pu
 
 ## License
 
-[CC0 1.0](LICENSE). Use this list freely.
+[MIT](LICENSE).
