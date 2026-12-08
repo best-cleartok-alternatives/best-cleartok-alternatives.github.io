@@ -2,7 +2,7 @@
 
 > A curated list of the best **ClearTok alternatives** for removing TikTok reposts in bulk, on iPhone, Android, and desktop browsers.
 
-**Live page:** https://askintml.github.io/best-cleartok-alternatives/
+**Live page:** https://best-cleartok-alternatives.github.io/
 
 [ClearTok](https://cleartok.io/) is one of the best-known TikTok repost removers. But TikTok has no "delete all reposts" button, so a whole category of tools now exists, and they differ in platform, pricing, filters, and privacy. This list compares them so you can pick the right one.
 
