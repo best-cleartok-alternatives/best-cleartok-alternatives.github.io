@@ -58,6 +58,12 @@ UnReposter loads your **entire** repost history, including the old reposts that 
 - **Free to start.** Premium raises the limit to 1,000 removals a day with no cooldown. A one-time **lifetime** option is available on iOS.
 - Rated **4.6★** on the App Store.
 
+<p>
+<img src="assets/repost-list.jpg" width="200" alt="Repost history">
+<img src="assets/select-and-filter.jpg" width="200" alt="Search and filter">
+<img src="assets/bulk-delete-progress.jpg" width="200" alt="Bulk removal progress">
+</p>
+
 **Best for:** anyone who wants one tool across iPhone, Android, and Chrome, with fine control over what to keep.
 
 ### 2. ClearTok
@@ -134,10 +140,6 @@ No. Removing a repost just takes it off your Reposts tab and out of your followe
 ## Contributing
 
 Know a tool that belongs here, or a listing that changed? [Open an issue or a pull request](../../issues). Please include a link to the tool's official site or store listing.
-
-## Disclosure
-
-This list is maintained by the team behind UnReposter. Facts about other tools come from their own public websites and store listings. Every tool listed is a legitimate option, so pick whichever fits you best.
 
 ## License
 
